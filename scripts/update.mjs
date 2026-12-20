@@ -1,6 +1,6 @@
 // Fetches Finnhub data and writes data/live.json. The key comes from the FINNHUB_API_KEY secret and is never written or logged.
 import {readFile, writeFile, mkdir} from 'node:fs/promises';
-const TICKERS = ['AMZN','AAPL','GOOGL','META','MSFT','PLTR','SPCX','ANT','NVDA','MU','ASML','CAT','AVGO','TSM','CRWD','PANW','V','MA','AXP','JPM','GS','BRK.B','LLY','COST','WMT','CEG','ZS','FTNT','S','TSLA'];
+const TICKERS = ['AMZN','AAPL','GOOGL','META','MSFT','PLTR','SPCX','ANT','NVDA','MU','ASML','CAT','AVGO','TSM','CRWD','PANW','V','MA','AXP','JPM','GS','BRK.B','LLY','COST','WMT','CEG','ZS','FTNT','S','TSLA','ADBE','SHOP','XYZ','SE','ALNY'];
 const BASE = process.env.FINNHUB_BASE || 'https://finnhub.io/api/v1';
 const PAUSE = Number(process.env.PAUSE_MS || 1100); // stays under 60 calls a minute
 const KEY = process.env.FINNHUB_API_KEY;
